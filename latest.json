@@ -1,7 +1,7 @@
 {
-  "version": "0.3.5",
-  "file": "bancone-patch-0.3.5.zip",
-  "sha256": "9eef492f5aa11ba04bb42f5cbeb3346ed8194cf3441e22f6c92e0908e430825c",
-  "notes": "Novità della 0.3.5\n- Puoi esportare bolle, chiusure e totali in Excel, e il riepilogo in PDF.\n- Nel menu stagione c'è Tutte le stagioni.\n- Incidenza merce: su 100 € incassati, quanti ne hai spesi in merce.\n- Il riepilogo è più semplice e lo puoi personalizzare.\n- In Impostazioni, Utenti: titolare, responsabile, barman, commercialista.",
+  "version": "0.3.6",
+  "file": "bancone-patch-0.3.6.zip",
+  "sha256": "bf18c5c9cb9ff56e924fb0625841b9cc7492b39e429532308017a3266e1f3d15",
+  "notes": "Corretto l'aggiornamento dal programma. Aggiorna ora chiude Bancone, sostituisce i file e lo riapre. Se non riesce, resta la versione di prima. Include anche la 0.3.5: esporta, incidenza merce, riepilogo e utenti.",
   "date": "2026-12-10"
 }
