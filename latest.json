@@ -1,7 +1,7 @@
 {
-  "version": "0.3.4",
-  "file": "bancone-patch-0.3.4.zip",
-  "sha256": "d57ea3ec9e928ae72a587b0be8309e497e4be88b41118604b4d1f1581beebe59",
-  "notes": "Novità della 0.3.4\n- Nel nuovo modello di chiusura, accanto a Data non c'è più la frase di spiegazione.\n- Si parla di giornata, non di serata.\n- Da questa versione Bancone può cercare da solo se c'è un aggiornamento. Lo trovi in Impostazioni. Resta anche Aggiorna da file.",
-  "date": "2026-12-09"
+  "version": "0.3.5",
+  "file": "bancone-patch-0.3.5.zip",
+  "sha256": "9eef492f5aa11ba04bb42f5cbeb3346ed8194cf3441e22f6c92e0908e430825c",
+  "notes": "Novità della 0.3.5\n- Puoi esportare bolle, chiusure e totali in Excel, e il riepilogo in PDF.\n- Nel menu stagione c'è Tutte le stagioni.\n- Incidenza merce: su 100 € incassati, quanti ne hai spesi in merce.\n- Il riepilogo è più semplice e lo puoi personalizzare.\n- In Impostazioni, Utenti: titolare, responsabile, barman, commercialista.",
+  "date": "2026-12-10"
 }
