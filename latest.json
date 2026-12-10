@@ -1,0 +1,7 @@
+{
+  "version": "0.3.4",
+  "file": "bancone-patch-0.3.4.zip",
+  "sha256": "d57ea3ec9e928ae72a587b0be8309e497e4be88b41118604b4d1f1581beebe59",
+  "notes": "Novità della 0.3.4\n- Nel nuovo modello di chiusura, accanto a Data non c'è più la frase di spiegazione.\n- Si parla di giornata, non di serata.\n- Da questa versione Bancone può cercare da solo se c'è un aggiornamento. Lo trovi in Impostazioni. Resta anche Aggiorna da file.",
+  "date": "2026-12-09"
+}
