@@ -1,8 +1,8 @@
 {
-  "version": "0.3.7",
-  "file": "bancone-patch-0.3.7.zip",
-  "sha256": "e64ab3f189f6588f69f9c8161de08e8e3b5e48fc3f061e0214f3d8b86f4c94ac",
-  "size": 2488288,
-  "notes": "Lingua dell'interfaccia, accessibilità, scheda Incasso configurabile e nomi del fornitore ricordati sulle bolle. L'aggiornamento dal programma resta quello corretto nella 0.3.6.",
+  "version": "0.3.8",
+  "file": "bancone-patch-0.3.8.zip",
+  "sha256": "fb991437b2415d46f1aa4588a22d3db0632a7b4ca7218474627a4497c0a68dad",
+  "size": 2630885,
+  "notes": "L'interfaccia è tradotta per intero in tutte e 10 le lingue: bolle, ricette, food cost, inventario, cassa, categorie, utenti, locali, fornitori e i nomi ricordati, modelli di chiusura, registro attività, avvisi, errori e finestre di conferma. Il controllo degli aggiornamenti resta quello della 0.3.6.",
   "date": "2026-12-17"
 }
