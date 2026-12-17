@@ -1,7 +1,8 @@
 {
-  "version": "0.3.6",
-  "file": "bancone-patch-0.3.6.zip",
-  "sha256": "bf18c5c9cb9ff56e924fb0625841b9cc7492b39e429532308017a3266e1f3d15",
-  "notes": "Corretto l'aggiornamento dal programma. Aggiorna ora chiude Bancone, sostituisce i file e lo riapre. Se non riesce, resta la versione di prima. Include anche la 0.3.5: esporta, incidenza merce, riepilogo e utenti.",
-  "date": "2026-12-10"
+  "version": "0.3.7",
+  "file": "bancone-patch-0.3.7.zip",
+  "sha256": "e64ab3f189f6588f69f9c8161de08e8e3b5e48fc3f061e0214f3d8b86f4c94ac",
+  "size": 2488288,
+  "notes": "Lingua dell'interfaccia, accessibilità, scheda Incasso configurabile e nomi del fornitore ricordati sulle bolle. L'aggiornamento dal programma resta quello corretto nella 0.3.6.",
+  "date": "2026-12-17"
 }
