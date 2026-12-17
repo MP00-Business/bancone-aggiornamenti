@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
-  "file": "bancone-patch-0.4.0.zip",
-  "sha256": "54d8bdf796b9f9dccb600632bd17b54b531cf148cea5a859b6dd2bd20508c8de",
-  "size": 2643009,
-  "notes": "Il riepilogo torna compatto, con le schede affiancate. La scheda Incasso mostra solo i numeri: periodo e valori da mostrare stanno nel pulsante Opzioni. La stagione si sceglie solo dalla barra a sinistra. All'avvio compare subito la schermata di attesa, mentre il server di produzione parte. L'aggiornamento da programma resta quello della 0.3.9.",
+  "version": "0.4.1",
+  "file": "bancone-patch-0.4.1.zip",
+  "sha256": "ef477881424a8ffeb477c96b5ce593ebc49b90ff4f2bb75a95fd74e169323dc6",
+  "size": 2644406,
+  "notes": "Corregge l'aggiornamento che falliva se restava aperto il server locale (node.exe) dopo la chiusura di Bancone. Lo script ora chiude quel node.exe, riprova a rinominare la cartella del server per dieci secondi e scrive il dettaglio in bancone-update.log. Se la porta 38473 e' occupata, l'app ne sceglie un'altra. Il resto resta quello della 0.4.0.",
   "date": "2026-12-17"
 }
