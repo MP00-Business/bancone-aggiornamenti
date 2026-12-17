@@ -1,8 +1,8 @@
 {
-  "version": "0.3.8",
-  "file": "bancone-patch-0.3.8.zip",
-  "sha256": "fb991437b2415d46f1aa4588a22d3db0632a7b4ca7218474627a4497c0a68dad",
-  "size": 2630885,
-  "notes": "L'interfaccia è tradotta per intero in tutte e 10 le lingue: bolle, ricette, food cost, inventario, cassa, categorie, utenti, locali, fornitori e i nomi ricordati, modelli di chiusura, registro attività, avvisi, errori e finestre di conferma. Il controllo degli aggiornamenti resta quello della 0.3.6.",
+  "version": "0.3.9",
+  "file": "bancone-patch-0.3.9.zip",
+  "sha256": "83a988a225edd776ef155d18311bfd74226e09cab3ed9db346bcd9d2171c8f49",
+  "size": 2632774,
+  "notes": "Corregge l'aggiornamento che lasciava il prompt nero su find e non riapriva Bancone. Lo script aspetta solo se quel PID e' davvero bancone.exe, al massimo venti secondi, poi chiude il programma e continua, senza finestre nere. Chi e' fermo sulla 0.3.8 con il prompt gia' aperto usi aggiorna-bancone.bat: Aggiorna ora, da quella versione, rilancia ancora lo script vecchio.",
   "date": "2026-12-17"
 }
