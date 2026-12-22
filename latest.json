@@ -1,8 +1,8 @@
 {
-  "version": "0.4.1",
-  "file": "bancone-patch-0.4.1.zip",
-  "sha256": "ef477881424a8ffeb477c96b5ce593ebc49b90ff4f2bb75a95fd74e169323dc6",
-  "size": 2644406,
-  "notes": "Corregge l'aggiornamento che falliva se restava aperto il server locale (node.exe) dopo la chiusura di Bancone. Lo script ora chiude quel node.exe, riprova a rinominare la cartella del server per dieci secondi e scrive il dettaglio in bancone-update.log. Se la porta 38473 e' occupata, l'app ne sceglie un'altra. Il resto resta quello della 0.4.0.",
-  "date": "2026-12-17"
+  "version": "0.4.2",
+  "file": "bancone-patch-0.4.2.zip",
+  "sha256": "8378d944fb2a09521a7af817bbc7c48c562e65d87612fc51d275d21b004cad79",
+  "size": 2670269,
+  "notes": "Aggiunge il bar demo Caffè della Darsena (aperto tutto l'anno a Portoferraio, 2025-2026) sull'account separato demo@bancone.test, la scheda Totale incassi con scelta Anno o Dall'apertura, il confronto anni dentro il grafico Incassi per mese e lo scostamento tra consumo teorico e venduto in Magazzino. Include anche la correzione dell'aggiornamento della 0.4.1.",
+  "date": "2026-12-22"
 }
