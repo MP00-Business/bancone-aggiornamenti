@@ -1,14 +1,14 @@
 {
-  "version": "0.4.9",
-  "file": "bancone-patch-0.4.9.zip",
-  "sha256": "7024521c30778691e97492f0467756a919867f18b0334d10c9cf5742321eabf1",
-  "size": 3346765,
-  "notes": "Correzioni dal primo utilizzo: totali acquisti, Cassa di oggi, modello semplice, Aiuto e Personale.",
-  "date": "2026-12-29",
+  "version": "0.5.0",
+  "file": "bancone-patch-0.5.0.zip",
+  "sha256": "203a41842ce87c30978f1634599ce4c5199e540be75fc40e7ce50c0f46982a54",
+  "size": 3347106,
+  "notes": "Lingua automatica dal dispositivo, con scelta manuale ancora disponibile.",
+  "date": "2026-12-30",
   "android": {
-    "version": "0.4.9",
-    "url": "https://raw.githubusercontent.com/MP00-Business/bancone-aggiornamenti/main/patches/bancone-0.4.9.apk",
-    "sha256": "3b6e64c19c8d93d66cfe24dcc4abf9b4a9554756ffabf0e98b16df5d54ead146",
+    "version": "0.5.0",
+    "url": "https://raw.githubusercontent.com/MP00-Business/bancone-aggiornamenti/main/patches/bancone-0.5.0.apk",
+    "sha256": "b6c42a24006f3e2f0fa5746e8b1dbe3396ec24351bd96b352f17708b1de3fa40",
     "size": 1521101
   }
 }
